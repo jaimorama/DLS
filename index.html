@@ -215,18 +215,13 @@ footer ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;flex-wrap:wra
 <span class="lm full" style="--logo-bg:#fff;--logo-pad:18px 22px;width:min(100%,420px);margin-bottom:28px" role="img" aria-label="digital LIFE services"></span>
 <span class="eyebrow">Get in touch</span>
 <h2>Ready to Feel Confident With Your Technology?</h2>
-<p>We would be glad to help. Tell us a little about what you need and we’ll call you back to talk it through. The first conversation is always free, and there’s never any pressure.</p>
-<p>Prefer to talk? Leave your phone number and we’ll call you.</p>
+<p>We would be glad to help. Send us a short email about what you need and we’ll get back to you to talk it through. The first conversation is always free, and there’s never any pressure.</p>
 </div>
-<form id="f" novalidate>
-<label>Name<input name="name" autocomplete="name" required></label>
-<label>Phone number<input name="phone" type="tel" autocomplete="tel"></label>
-<label>Email<input name="email" type="email" autocomplete="email"></label>
-<label>How can we help?<select name="topic"><option>New device setup</option><option>Transfer my data</option><option>Backups &amp; security</option><option>Something else</option></select></label>
-<label>Message<textarea name="msg"></textarea></label>
-<button class="btn" type="submit">Connect Now</button>
-<div id="ok" role="status">Thank you! We’ll be in touch shortly.</div>
-</form>
+<div style="background:var(--card);color:var(--ink);padding:44px 32px;border-radius:24px;text-align:center">
+<h3>Send Us a Message</h3>
+<p>Tap the button below to open your email, or write to us at <a href="mailto:jaimie@digitallife.services" style="color:var(--brand);font-weight:600">jaimie@digitallife.services</a>.</p>
+<a class="btn" href="mailto:jaimie@digitallife.services?subject=Digital%20Life%20Services%20Inquiry">Contact Us</a>
+</div>
 </div>
 </section>
 </main>
@@ -242,7 +237,6 @@ footer ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;flex-wrap:wra
 const b=document.querySelector('.menu'),l=document.getElementById('links');
 b.addEventListener('click',()=>{const o=l.classList.toggle('open');b.setAttribute('aria-expanded',o)});
 l.addEventListener('click',e=>{if(e.target.tagName==='A'){l.classList.remove('open');b.setAttribute('aria-expanded',false)}});
-document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('ok').style.display='block';e.target.reset()});
 </script>
 </body>
 </html>
